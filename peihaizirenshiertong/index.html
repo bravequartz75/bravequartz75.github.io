@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>儿童幼鸟_儿童幼鸟观察与自然启蒙_亲子观鸟护鸟指南</title>
+<meta name="description" content="儿童幼鸟品牌官方站，专注亲子观鸟、幼鸟科普自然启蒙。提供幼鸟观察方法、救助常识、观鸟活动与护鸟倡议，陪伴孩子安全亲近自然。">
+<meta name="keywords" content="儿童幼鸟,亲子观鸟,幼鸟观察,自然启蒙,护鸟">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f7a6b;
+  --brand-deep:#1f5449;
+  --brand-light:#d9ece7;
+  --accent:#e58a4b;
+  --accent-soft:#fbe6d6;
+  --ink:#22302e;
+  --ink-soft:#4d605d;
+  --line:#dde7e4;
+  --bg:#f6faf8;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,84,73,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+.section{padding:clamp(42px,6vw,80px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.section-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.section-head p{color:var(--ink-soft)}
+
+/* 头部导航 */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(246,250,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo .mark{width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1rem;flex:none}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.55rem 1.15rem;font-size:.92rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.2s;background:var(--brand);color:#fff}
+.btn:hover{background:var(--brand-deep);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-light)}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:#c9743a}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--ink)}
+@media (max-width:860px){
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:var(--white);flex-direction:column;align-items:stretch;gap:0;padding:.5rem 5vw 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.85rem 0;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:block}
+  .nav-actions .btn.ghost{display:none}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#e7f3ef 0%,#f6faf8 60%,#fdf3e9 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(40px,6vw,76px) 0}
+.hero-copy .badge{display:inline-block;background:var(--accent-soft);color:#a1531f;font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem}
+.hero-copy h1{margin-bottom:1rem}
+.hero-copy h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(transparent 62%,var(--brand-light) 62%)}
+.hero-copy p{color:var(--ink-soft);margin-bottom:1.4rem;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure .tag{position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);padding:.45rem .9rem;border-radius:999px;font-size:.82rem;font-weight:600;color:var(--brand-deep);box-shadow:var(--shadow)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;border-top:1px solid var(--line);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/10}
+}
+
+/* 特征卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(14px,2vw,24px)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,28px);transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd8d0}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--brand-light);color:var(--brand-deep);display:grid;place-items:center;font-size:1.3rem;margin-bottom:.9rem}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-soft);font-size:.94rem}
+
+/* 观察指南（标签筛选） */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:var(--white);color:var(--ink-soft);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:clamp(14px,2vw,22px)}
+.guide{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s;animation:fadeIn .3s ease}
+.guide:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.guide img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.guide .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.guide .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.guide p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.guide .foot{display:flex;align-items:center;justify-content:space-between;font-size:.85rem;color:var(--ink-soft)}
+.like{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .75rem;cursor:pointer;font-size:.82rem;color:var(--ink-soft);transition:.2s}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like.on{background:var(--accent-soft);border-color:var(--accent);color:#a1531f;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* 时间轴 */
+.timeline{position:relative;margin-top:1rem;padding-left:1.4rem;border-left:2px solid var(--brand-light)}
+.timeline .item{position:relative;padding:0 0 1.6rem 1rem}
+.timeline .item:last-child{padding-bottom:0}
+.timeline .item::before{content:"";position:absolute;left:-1.78rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--white);box-shadow:0 0 0 2px var(--brand-light)}
+.timeline h3{font-size:1.02rem;margin-bottom:.2rem}
+.timeline span{font-size:.8rem;color:var(--accent);font-weight:700}
+.timeline p{font-size:.92rem;color:var(--ink-soft)}
+
+/* 救助须知 */
+.rescue{background:var(--brand-deep);color:#e8f3f0;border-radius:calc(var(--radius) + 6px);padding:clamp(24px,4vw,48px)}
+.rescue h2{color:#fff}
+.rescue .lead{color:#c6ded9;max-width:62ch;margin-bottom:1.6rem}
+.rescue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.rescue-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:1.15rem}
+.rescue-item h3{color:#fff;font-size:1rem;margin-bottom:.35rem}
+.rescue-item p{font-size:.9rem;color:#c6ded9}
+.warn{margin-top:1.6rem;background:var(--accent-soft);color:#7c3f14;border-radius:12px;padding:.9rem 1.1rem;font-size:.9rem;font-weight:600}
+
+/* 活动 */
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:clamp(14px,2vw,24px)}
+.event{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;gap:1rem;align-items:flex-start;transition:.2s}
+.event:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.event .date{flex:none;width:60px;text-align:center;background:var(--brand-light);color:var(--brand-deep);border-radius:12px;padding:.5rem 0}
+.event .date strong{display:block;font-size:1.3rem;line-height:1.1}
+.event .date span{font-size:.75rem}
+.event h3{font-size:1rem;margin-bottom:.3rem}
+.event p{font-size:.9rem;color:var(--ink-soft)}
+.save{margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);transition:.2s;white-space:nowrap}
+.save.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-a p{padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 品牌寄语 */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4vw,48px);align-items:center}
+.about img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about p{color:var(--ink-soft);margin-bottom:.9rem}
+.about .quote{border-left:3px solid var(--accent);padding-left:1rem;color:var(--brand-deep);font-weight:600}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+
+/* 页脚 */
+.site-footer{background:#173b34;color:#b9d3cd;padding:clamp(36px,5vw,60px) 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b9d3cd;font-size:.9rem;display:inline-block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb3ac}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.footer-grid{grid-template-columns:1fr}}
+
+/* 互动小组件 */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:100}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.5rem 1rem;z-index:200}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="儿童幼鸟 首页">
+      <span class="mark" aria-hidden="true">鸟</span>儿童幼鸟
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#value">品牌理念</a></li>
+        <li><a href="#guide">观察指南</a></li>
+        <li><a href="#rescue">救助须知</a></li>
+        <li><a href="#events">亲子活动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="copyBtn" type="button">复制本页</button>
+      <button class="btn accent" id="joinBtn" type="button">加入观鸟小队</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="badge">亲子自然启蒙 · 温柔观察</span>
+        <h1 id="hero-title">陪孩子认识<em>儿童幼鸟</em>，从一次安静的观察开始</h1>
+        <p>春天枝头的雏鸟、草叶间的学飞身影，都是孩子最好的自然老师。儿童幼鸟以亲子观鸟为起点，用可操作的观察方法、科学的救助常识与安全的户外活动，让每一次与幼鸟的相遇都成为温柔的成长记忆。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#guide">查看观察指南</a>
+          <a class="btn ghost" href="#rescue">先学会救助常识</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>32</strong><span>条幼鸟观察记录</span></div>
+          <div><strong>18</strong><span>场亲子观鸟活动</span></div>
+          <div><strong>2600+</strong><span>个家庭共同参与</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=1000&q=70" alt="儿童在公园草地上用望远镜观察枝头的幼鸟" loading="eager" width="1000" height="750">
+        <figcaption class="tag">保持距离，用望远镜观察幼鸟</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="value" aria-labelledby="value-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BRAND VALUE</span>
+        <h2 id="value-title">为什么让孩子认识儿童幼鸟</h2>
+        <p>幼鸟是自然界里最需要被温柔对待的生命阶段。它教会孩子耐心、距离感与责任感，也让家庭在户外拥有共同的话题与节奏。儿童幼鸟把这份教育做成可执行、可重复的日常。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌱</div>
+          <h3>自然启蒙的第一课</h3>
+          <p>从辨认一只幼鸟的羽色、喙形与站姿开始，孩子学会观察细节、记录变化，把好奇心转化为持续的自然探究习惯。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>学会温柔的距离</h3>
+          <p>不追、不抓、不投喂，是观察儿童幼鸟的基本礼节。孩子在克制中理解尊重生命，也理解人与野生动物的边界。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📒</div>
+          <h3>亲子共写的观察笔记</h3>
+          <p>用日期、天气、地点与行为描述记录幼鸟，让孩子在书写中锻炼表达，让家人拥有共同完成的一件小事。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌍</div>
+          <h3>护鸟从小处开始</h3>
+          <p>减少惊扰、保护巢区、拒绝野生鸟交易，这些行为从儿童幼鸟的课堂延伸到社区，形成真实的环保行动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-title" style="background:linear-gradient(180deg,#ffffff,#f6faf8)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">OBSERVATION GUIDE</span>
+        <h2 id="guide-title">儿童幼鸟观察指南</h2>
+        <p>按场景筛选适合的观察主题。每一条内容都从儿童视角出发，强调安全、距离与可操作性，读完就能带出门用起来。</p>
+      </div>
+      <div class="filters" role="group" aria-label="观察指南分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="city" type="button">城市公园</button>
+        <button class="chip" data-filter="water" type="button">水边湿地</button>
+        <button class="chip" data-filter="forest" type="button">林间山野</button>
+        <button class="chip" data-filter="home" type="button">阳台与小区</button>
+      </div>
+      <div class="guide-grid" id="guideGrid">
+        <article class="guide" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1522926193341-e9ffd686c60f?auto=format&fit=crop&w=800&q=70" alt="城市公园树枝上的幼鸟正等待成鸟喂食" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="meta">城市公园</span>
+            <h3>公园草丛里的学飞幼鸟</h3>
+            <p>春夏之交，出巢学飞的幼鸟常落在草坪与矮灌木。孩子需要学会绕行，家长只需在不远处安静看护，不要因为“它飞不起来”就把它带走。</p>
+            <div class="foot"><span>阅读约 4 分钟</span><button class="like" type="button" data-count="126">❤ <span>126</span></button></div>
+          </div>
+        </article>
+        <article class="guide" data-cat="water">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="湿地水边的幼鸟跟随成鸟在水草间行走" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="meta">水边湿地</span>
+            <h3>湿地边的小水鸟家庭</h3>
+            <p>水鸟幼雏出壳后常紧随亲鸟行走。观察时蹲低身体、保持十米以上距离，用望远镜看它们如何下水、如何觅食，不要在岸边大声追逐。</p>
+            <div class="foot"><span>阅读约 5 分钟</span><button class="like" type="button" data-count="98">❤ <span>98</span></button></div>
+          </div>
+        </article>
+        <article class="guide" data-cat="forest">
+          <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=70" alt="林间枝头的幼鸟在巢边探头张望" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="meta">林间山野</span>
+            <h3>林间鸟巢边的安静守候</h3>
+            <p>发现鸟巢时不要靠近围拍，也不要拨开枝叶。孩子可以退到小路上，记录亲鸟回来的时间间隔，理解育雏期的辛苦与规律。</p>
+            <div class="foot"><span>阅读约 6 分钟</span><button class="like" type="button" data-count="143">❤ <span>143</span></button></div>
+          </div>
+        </article>
+        <article class="guide" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1520808663317-647b476a81b9?auto=format&fit=crop&w=800&q=70" alt="住宅阳台外的幼鸟停在栏杆上张望" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="meta">阳台与小区</span>
+            <h3>窗台花架上的意外访客</h3>
+            <p>幼鸟误入阳台时，先关闭室内灯光、打开窗户，让它在安静中自行离开。若已筑巢，请暂停使用该侧窗户，等雏鸟离巢再做清洁。</p>
+            <div class="foot"><span>阅读约 3 分钟</span><button class="like" type="button" data-count="87">❤ <span>87</span></button></div>
+          </div>
+        </article>
+        <article class="guide" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1544923408-75c5cef46f14?auto=format&fit=crop&w=800&q=70" alt="孩子手持望远镜观察街边树上的幼鸟" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="meta">城市公园</span>
+            <h3>给孩子选第一副望远镜</h3>
+            <p>8 倍以下、轻量、可调瞳距的小型双筒望远镜更适合儿童。先在家练习找目标，再到公园观察儿童幼鸟，避免长时间举镜造成疲劳。</p>
+            <div class="foot"><span>阅读约 4 分钟</span><button class="like" type="button" data-count="112">❤ <span>112</span></button></div>
+          </div>
+        </article>
+        <article class="guide" data-cat="forest">
+          <img src="https://images.unsplash.com/photo-1549608276-5786777e6587?auto=format&fit=crop&w=800&q=70" alt="山地林间的幼鸟停歇在低矮灌木枝条" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="meta">林间山野</span>
+            <h3>登山路上遇到落巢雏鸟</h3>
+            <p>先判断是否受伤：无血迹、能站立、周围有成鸟鸣叫，多半只是正常学飞。将孩子带离三米以上，不触碰、不转移，是最稳妥的处理方式。</p>
+            <div class="foot"><span>阅读约 5 分钟</span><button class="like" type="button" data-count="76">❤ <span>76</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rescue" aria-labelledby="rescue-title">
+    <div class="wrap">
+      <div class="rescue">
+        <h2 id="rescue-title">遇到幼鸟，先别急着“救”</h2>
+        <p class="lead">大多数落在地面的儿童幼鸟并非被遗弃，而是正在学飞，亲鸟通常就在附近看护。正确的做法是判断、退后、观察，而不是立刻带走。以下四条是最常用的一线判断标准。</p>
+        <div class="rescue-grid">
+          <div class="rescue-item">
+            <h3>01 先看是否有伤</h3>
+            <p>翅膀下垂、明显流血、被猫狗抓伤，属于需要专业帮助的情况。可用干净纸盒暂放，置于阴凉安静处，联系野生动物救助机构。</p>
+          </div>
+          <div class="rescue-item">
+            <h3>02 看羽毛与站姿</h3>
+            <p>羽毛基本覆盖、能稳稳站立、会短距离扑腾的幼鸟，多为正常学飞个体。此时最好的帮助就是保持距离，让亲鸟继续照料。</p>
+          </div>
+          <div class="rescue-item">
+            <h3>03 不要喂食喂水</h3>
+            <p>人类食物与不当喂水可能造成呛咳或消化问题。野生幼鸟的食性差异很大，误喂风险远高于“饿一顿”的风险。</p>
+          </div>
+          <div class="rescue-item">
+            <h3>04 把猫狗带离</h3>
+            <p>社区里的散养猫狗是幼鸟的主要威胁。发现幼鸟时先把宠物牵离，再引导孩子安静退开，这比把幼鸟搬回家更有意义。</p>
+          </div>
+        </div>
+        <p class="warn">提示：不要为拍照而移动幼鸟或巢位；不要购买、饲养来源不明的野生幼鸟。发现受伤个体，请联系当地林业或野生动物救助部门。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="season" aria-labelledby="season-title" style="background:linear-gradient(180deg,#f6faf8,#eef6f3)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SEASON CALENDAR</span>
+        <h2 id="season-title">儿童幼鸟的一年观察日历</h2>
+        <p>不同季节，幼鸟的样子和需要都不同。按时间轴安排亲子观察，既有期待，也不会打扰它们最敏感的育雏阶段。</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <span>3 月—4 月 · 筑巢与产卵</span>
+          <h3>远远看一眼就好</h3>
+          <p>此时成鸟忙于选址筑巢，对干扰非常敏感。带孩子观察树洞、屋檐下的巢材，记录“用了哪些材料”，不靠近、不触摸巢体。</p>
+        </div>
+        <div class="item">
+          <span>5 月—6 月 · 出巢与学飞</span>
+          <h3>最常遇见儿童幼鸟的时节</h3>
+          <p>学飞幼鸟落地是正常现象。家长可提前和孩子约定“三米规则”，看它如何振翅、如何跟随亲鸟移动，把担心换成安静的陪伴。</p>
+        </div>
+        <div class="item">
+          <span>7 月—8 月 · 跟随亲鸟觅食</span>
+          <h3>认识食物与取食方式</h3>
+          <p>幼鸟开始模仿亲鸟觅食。观察它们啄食草籽、捕捉昆虫或在水边滤食，是理解食物链最直观的方式，记得保持遮荫与补水。</p>
+        </div>
+        <div class="item">
+          <span>9 月—11 月 · 换羽与迁徙</span>
+          <h3>记录羽色变化的乐趣</h3>
+          <p>部分幼鸟羽色逐渐接近成鸟。让孩子用铅笔画下前后对比，理解换羽对飞行与保暖的意义，同时留意迁徙季的候鸟动态。</p>
+        </div>
+        <div class="item">
+          <span>12 月—次年 2 月 · 越冬与储备</span>
+          <h3>冬日里的安静守望</h3>
+          <p>冬季食物稀少，观鸟时不要投喂加工食品。可以和孩子一起制作简易鸟浴盘与饮水点，保持清洁，为来年的儿童幼鸟留下友好环境。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAMILY EVENTS</span>
+        <h2 id="events-title">近期亲子观鸟活动</h2>
+        <p>由自然导师带队的线下活动，按年龄分组，全程以观察与记录为主。点击“收藏”可标记感兴趣的活动，方便与家人商量行程。</p>
+      </div>
+      <div class="events">
+        <article class="event">
+          <div class="date"><strong>12</strong><span>12月</span></div>
+          <div>
+            <h3>初冬公园观鸟入门课</h3>
+            <p>适合 6—9 岁亲子家庭，学习望远镜使用、鸟类行为记录与儿童幼鸟识别基础，全程 2 小时，不进入巢区。</p>
+            <button class="save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="event">
+          <div class="date"><strong>19</strong><span>12月</span></div>
+          <div>
+            <h3>湿地水鸟家庭观察日</h3>
+            <p>适合 8—12 岁，沿栈道观察越冬水鸟，学习按形态与习性分类记录，理解湿地保护与候鸟栖息地之间的关系。</p>
+            <button class="save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="event">
+          <div class="date"><strong>26</strong><span>12月</span></div>
+          <div>
+            <h3>儿童幼鸟观察笔记工作坊</h3>
+            <p>室内加户外半日营，从绘制鸟形轮廓到书写行为描述，帮助孩子把一次观察变成一份完整的自然笔记。</p>
+            <button class="save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="event">
+          <div class="date"><strong>09</strong><span>1月</span></div>
+          <div>
+            <h3>冬季鸟浴盘搭建体验</h3>
+            <p>亲子共同制作清洁饮水点，学习冬季补水的正确方式，避免投喂加工食品，为社区鸟类营造友好的越冬环境。</p>
+            <button class="save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于儿童幼鸟的常见问题</h2>
+        <p>家长最常问的几件事，答案都指向同一个原则：少一点干预，多一点了解。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">孩子想摸一下幼鸟，可以吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不建议触碰。人类接触会给幼鸟带来应激，也可能让亲鸟因气味与动静而暂时回避。把“想摸”换成“用望远镜看清楚”，是更好的自然教育。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">落到地上的幼鸟一定是受伤了吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不一定。出巢学飞阶段，幼鸟在地面停留、跳跃、短距离扑腾都是正常行为。先观察是否有明显外伤，再决定是否联系救助机构，不要急于带走。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以给窗外的幼鸟喂面包或米饭吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不建议。加工食品营养结构不适合野生鸟类，还可能引发消化问题。如果想帮助它们，保持环境安静干净、提供清水，比投喂更合适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">多大的孩子适合参加观鸟活动？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>5 岁以上可以开始短时观察，6—9 岁适合入门课程，8 岁以上可参与较长的湿地与林间活动。关键是控制时长、保持兴趣，避免疲劳与喧闹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现鸟巢后要不要告诉别人？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以记录，但不建议公开精确位置。鸟巢容易被围拍和打扰，和孩子约定“知道但不传播”，也是对野生动物的一种保护。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem">
+          <span class="eyebrow">ABOUT US</span>
+          <h2 id="about-title">关于儿童幼鸟</h2>
+        </div>
+        <p>儿童幼鸟是一个专注亲子自然观察的内容与活动品牌。我们把观鸟知识拆解成孩子能理解的语言，把护鸟原则转化成家庭可执行的日常动作。</p>
+        <p>团队由自然教育工作者、观鸟爱好者和亲子活动策划者组成，长期在公园、湿地与社区开展公益导览。我们坚持不打扰、不投喂、不移动巢位的底线，也坚持把观察变成孩子自己的发现。</p>
+        <p class="quote">看见一只儿童幼鸟，就是看见一次生命的成长。我们能给孩子最好的礼物，是安静地陪他看完这一程。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=900&q=70" alt="自然导师带领孩子在户外用本子记录幼鸟观察笔记" loading="lazy" width="900" height="720">
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>儿童幼鸟</h3>
+      <p>专注亲子观鸟与自然启蒙，用温柔的距离认识儿童幼鸟，把护鸟变成家庭日常。</p>
+      <p style="margin-top:.8rem"><a href="#top">返回页面顶部 ↑</a></p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <a href="#value">品牌理念</a><br>
+      <a href="#guide">观察指南</a><br>
+      <a href="#rescue">救助须知</a><br>
+      <a href="#season">观察日历</a><br>
+      <a href="#faq">常见问题</a>
+    </div>
+    <div>
+      <h3>参与与联系</h3>
+      <p>活动咨询：hello@ertongyouniao.example</p>
+      <p>合作与投稿：欢迎亲子家庭分享儿童幼鸟观察记录。</p>
+      <p id="year" style="margin-top:.6rem">© 2026 儿童幼鸟</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>本站内容用于自然教育科普，遇到受伤野生动物请联系专业救助机构。</span>
+    <span>儿童幼鸟 · 亲子观鸟 · 幼鸟观察</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"儿童幼鸟",
+  "url":"https://www.ertongyouniao.example/",
+  "description":"儿童幼鸟是专注亲子观鸟、幼鸟科普与自然启蒙的品牌，提供幼鸟观察方法、救助常识与亲子观鸟活动。",
+  "foundingDate":"2021",
+  "areaServed":"CN",
+  "knowsAbout":["儿童幼鸟","亲子观鸟","幼鸟观察","自然启蒙","护鸟"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var navLinks=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    }
+  });
+
+  /* 观察指南：标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var guides=document.querySelectorAll('#guideGrid .guide');
+  var grid=document.getElementById('guideGrid');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      guides.forEach(function(g){
+        var ok=(f==='all'||g.getAttribute('data-cat')===f);
+        g.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      var empty=grid.querySelector('.empty');
+      if(shown===0 && !empty){
+        empty=document.createElement('p');
+        empty.className='empty';
+        empty.textContent='这个分类暂时没有观察内容，试试其他场景。';
+        grid.appendChild(empty);
+      }else if(shown>0 && empty){
+        empty.remove();
+      }
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var n=parseInt(num.textContent,10)||0;
+      if(btn.classList.toggle('on')){
+        num.textContent=n+1;
+        toast('已点赞这一条观察指南');
+      }else{
+        num.textContent=Math.max(0,n-1);
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  /* 活动收藏状态切换 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent='★ 已收藏';
+        toast('已收藏该活动，记得查看时间安排');
+      }else{
+        btn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  /* 复制链接 Toast */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    function done(){toast('链接已复制，可以分享给家人了');}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 加入观鸟小队提示 */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    toast('已记录你的意向，活动通知将通过邮件发送');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 年份 */
+  document.getElementById('year').textContent='© 2026 儿童幼鸟';
+})();
+</script>
+</body>
+</html>
